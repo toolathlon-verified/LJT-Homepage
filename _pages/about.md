@@ -20,7 +20,7 @@ Skills
 * Natural Language Processing
 * Machine Learning
 
-Academic Background
+Education
 ======
 * Ph.D. in Computer Science, Hong Kong University of Science and Technology (HKUST), 2024 - Present
 * B.Eng., Shanghai Jiao Tong University (SJTU), 2020 - 2024
@@ -46,7 +46,7 @@ Awards
 ======
 * Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
-Contact
+Contact Information
 ======
 * Email: jliugi@connect.ust.hk
 * GitHub: [Vicent0205](https://github.com/Vicent0205)
